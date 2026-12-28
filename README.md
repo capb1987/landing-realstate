@@ -2,13 +2,13 @@
 
 Landing page para una empresa de inmobiliaria en Barranquilla, Colombia. Permite a los clientes encontrar apartamentos disponibles, leer artículos del blog y contactar al equipo de ventas.
 
-![Vista principal del hero con imagen parallax]
+***[Vista principal del hero con imagen parallax]
 <img width="1920" height="969" alt="Smart-House-Landing-Page - Hero - new" src="https://github.com/user-attachments/assets/e674f5f0-e48e-4fea-8a4c-327cca317b9d" />
 
-![Sección de propiedades destacadas]
+***[Sección de propiedades destacadas]
 <img width="1920" height="969" alt="properties-section-new" src="https://github.com/user-attachments/assets/8f507e27-e256-4fc6-9067-46c20653435e" />
 
-![Formulario de contacto con validación en tiempo real]
+***[Formulario de contacto con validación en tiempo real]
 <img width="1920" height="1321" alt="contact-new" src="https://github.com/user-attachments/assets/dcdf3468-e45e-4ea3-90a9-3ecf7fbdb631" />
 
 

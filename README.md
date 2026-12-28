@@ -1,6 +1,6 @@
 # Smart House - Landing Page Inmobiliaria
 
-Landing page para una empresa de inmobiliaria en Barranquilla, Colombia. Permite a los clientes encontrar apartamentos disponibles, leer artículos del blog y contactar al equipo de ventas.
+Landing page que simula para una empresa de inmobiliaria en Barranquilla, Colombia. Permite a los clientes encontrar apartamentos disponibles, leer artículos del blog y contactar al equipo de ventas.
 
 ### Vista principal del hero con imagen parallax
 <img width="1920" height="969" alt="Smart-House-Landing-Page - Hero - new" src="https://github.com/user-attachments/assets/e674f5f0-e48e-4fea-8a4c-327cca317b9d" />
